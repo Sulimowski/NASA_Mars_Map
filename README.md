@@ -1,5 +1,8 @@
 # Martian Map — plan a safe walk on Mars, on real data
 
+#Presentation FROM HACKATHON: https://canva.link/65ihju2sn50hxpn
+there you will find all necessary information about our project
+
 Our entry for the NASA Space Apps Challenge 2026, *Interplanetary Survival Guide: Martian Map*.
 
 An astronaut stepping out on Mars needs to know more than where the rocks are: how steep the
